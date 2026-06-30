@@ -27,4 +27,4 @@
 :HL["/assets/figma/gift-card-bg.svg","image"]
 :HL["/assets/figma/hero-bottom-wave.svg","image"]
 :HL["/assets/figma/learn-icon-6.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"efir_passiv_bonds","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"hZA-0UFbXwJ7Tvs6L42If"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"efir_passiv_bonds","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"JkwQkiuv7jrPLyLUAkv82"}
